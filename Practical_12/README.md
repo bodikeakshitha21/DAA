@@ -1,5 +1,4 @@
 # Practical 12
-# Practical 12
 # Summary
 The Travelling Salesman Problem is used to find the shortest possible route in which a salesman visits every city exactly once and returns to the starting city.
 # Conclusion
